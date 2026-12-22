@@ -1,4 +1,3 @@
-import Head from "next/head"
 import * as React from "react"
 import DropArea from "../components/DropArea"
 import type { Base64Data } from "../components/ResultsDisplay"
@@ -41,9 +40,6 @@ export default class Home extends React.Component {
         const { forceType, type, base64 } = this.state
 
         return <>
-            <Head>
-                <title>Convert File To Base64</title>
-            </Head>
             <h1>Convert File To Base64</h1>
 
             <div className={styles.input}>
