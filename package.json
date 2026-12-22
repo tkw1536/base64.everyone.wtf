@@ -5,8 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview",
+    "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
     "async": "^3.2.6",
@@ -19,10 +18,7 @@
     "@types/react": "^19.0.12",
     "@types/react-copy-to-clipboard": "^5.0.7",
     "@types/react-dom": "^19.3.0",
-    "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.77.0",
     "@vitejs/plugin-react": "^6.4.0",
-    "eslint": "^10.17.0",
     "typescript": "^5.8.2",
     "vite": "^8.4.5"
   },
