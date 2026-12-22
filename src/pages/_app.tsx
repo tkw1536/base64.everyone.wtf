@@ -9,7 +9,7 @@ export default function App({ Component, pageProps }: AppProps) {
       <Component {...pageProps} />
     </main>
     <footer>
-        <ClientSideScript src="https://inform.everyone.wtf/legal.min.js" data-site-id={process.env.NEXT_ENV_PUBLIC_TRACKING_ID} />
+        <ClientSideScript src="https://inform.everyone.wtf/legal.min.js" />
     </footer>
   </>)
 }
